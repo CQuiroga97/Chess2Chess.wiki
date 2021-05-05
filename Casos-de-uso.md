@@ -1,6 +1,6 @@
 | Casos | Nombre Corto | Prioridad |
 |---|---|---|
-|[CU_001]|C1|Media|
+|[CU_001](https://github.com/CQuiroga97/Proyectos_Python/wiki/CU_001)|Conexión multijugador|Media|
 |[CU_002]|C1|Alta|
 |[CU_003]|C1|Alta|
 |[CU_004]|C1|Media|
