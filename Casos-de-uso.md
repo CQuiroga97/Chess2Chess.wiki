@@ -1,0 +1,10 @@
+| Casos | Nombre Corto | Prioridad |
+|---|---|---|
+|[CU_001]|C1|Media|
+|[CU_002]|C1|Alta|
+|[CU_003]|C1|Alta|
+|[CU_004]|C1|Media|
+|[CU_005]|C1|Baja|
+|[CU_006]|C1|Media|
+|[CU_007]|C1|Media|
+|[CU_008]|C1|Media|
