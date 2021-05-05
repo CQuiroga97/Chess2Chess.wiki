@@ -8,9 +8,9 @@ _Estas instrucciones te permitirán obtener una copia del proyecto en funcionami
 
 Mira **Deployment** para conocer como desplegar el proyecto.
 
-### Casos de uso
+### Documentación
 
-Esta es la lista de casos de uso que se implementan en este proyecto:
+[Requerimientos](https://github.com/CQuiroga97/Proyectos_Python/wiki/Requerimientos)
 
 [Casos de uso](https://github.com/CQuiroga97/Proyectos_Python/wiki/Casos-de-uso)
 
