@@ -12,7 +12,7 @@ Mira **Deployment** para conocer como desplegar el proyecto.
 
 Esta es la lista de casos de uso que se implementan en este proyecto:
 
-(https://github.com/CQuiroga97/Proyectos_Python/wiki/Casos-de-uso)
+Casos de uso(https://github.com/CQuiroga97/Proyectos_Python/wiki/Casos-de-uso)
 
 ### Pre-requisitos 📋
 
