@@ -1,4 +1,4 @@
-# Ajedrez
+# Chess2Chess
 
 Este proyecto contara con diferentes recursos de JAVA que permitiran el uso de un Ajedrez multijugador
 
