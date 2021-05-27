@@ -14,7 +14,7 @@ Mira **Deployment** para conocer como desplegar el proyecto.
 
 [Casos de uso](https://github.com/CQuiroga97/Proyectos_Python/wiki/Casos-de-uso)
 
-[Presentación](https://drive.google.com/file/d/1fVauo_ExxVxAMS0Z7icVfloe_-O8pFDe/view?usp=sharing)
+[Presentación](https://www.canva.com/design/DAEfoX9UOAM/WjuZplWOIKdUQkn_XepQrw/view?utm_content=DAEfoX9UOAM&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 
 ### Pre-requisitos 📋
 
