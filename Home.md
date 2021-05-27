@@ -14,6 +14,8 @@ Mira **Deployment** para conocer como desplegar el proyecto.
 
 [Casos de uso](https://github.com/CQuiroga97/Proyectos_Python/wiki/Casos-de-uso)
 
+[Presentación](https://drive.google.com/file/d/1fVauo_ExxVxAMS0Z7icVfloe_-O8pFDe/view?usp=sharing)
+
 ### Pre-requisitos 📋
 
 _Que cosas necesitas para instalar el software y como instalarlas_
