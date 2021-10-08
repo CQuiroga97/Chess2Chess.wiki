@@ -2,7 +2,7 @@
 ## Identificación
 
 | Campo| Información|
-| -----| ---- |
+| ---- | ---- |
 | Autor | MAMR - 2/05/2021 |
 | Nombre | Movimiento de piezas. |
 | Descripción | Elaborar el movimiento de las piezas en el tablero de ajedrez en contra movimiento, con el jugador que este habilitado para mover. |
@@ -12,7 +12,7 @@
 | Requerimiento(s)  base | RFA_003, RFA_002, RFA_004 |
 | Precondiciones  | Cargar la lista de jugadas, pausar el tiempo del oponente, activar el tiempo del jugador |
 | Postcondiciones | N/A |
-| Mockup| <p align = "center"><b>Se activa al mover una de sus piezas en el tablero.</b></p> <p align = "center"><img src = "https://github.com/mgueloU2/AjedrezMultijugadorMAMR/blob/main/Wiki_data/imagenes/img_REQUERIMIENTOS/Movimientos%20Posibles%20(Realizado%20en%20Balsamiq).png" width = "600px" aligth = "600px"></p>|
+| Mockup| <p align = "center"><b>Se activa al mover una de sus piezas en el tablero.</b></p> <p align = "center"><img src = "https://github.com/CQuiroga97/Chess2Chess/blob/master/imagenes/Movimientos%20Posibles%20(Realizado%20en%20Balsamiq).png" width = "600px" aligth = "600px"></p> |
 
 ## Flujo
 
