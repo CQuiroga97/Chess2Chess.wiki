@@ -9,7 +9,7 @@
 | Requerimiento(s)  base | RF_001, RF_004, RF_005, RF_006 |
 | Precondiciones  | Iniciar el juego con un usuario |
 | Postcondiciones | Ambos jugadores deben mantenerse en la partida|
-| Mockup|  |
+| Mockup| <p align = "center"><b>Se activa al mover una de sus piezas en el tablero.</b></p> <p align = "center"><img src = "https://github.com/CQuiroga97/Chess2Chess/blob/master/imagenes/Movimientos%20Posibles%20(Realizado%20en%20Balsamiq).png" width = "600px" aligth = "600px"></p> |
 
 ## Flujo
 
