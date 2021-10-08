@@ -1,1 +1,5 @@
-![Diagramas](https://scontent.fbog2-5.fna.fbcdn.net/v/t1.15752-9/188413249_321693096004762_887048096102204176_n.png?_nc_cat=110&ccb=1-3&_nc_sid=ae9488&_nc_eui2=AeESAOFEqudryG8HNK2F1Sz-u7JbvLnc5Qm7slu8udzlCTDMuqjLtOqM5-m7Rg0twK97RdC5SiMLfXbjhFenIIJV&_nc_ohc=TOVdGGzR0h0AX9Ai-54&_nc_ht=scontent.fbog2-5.fna&oh=74d3837afbbc965b579e93b7a4a535ca&oe=60D62345)
+Imagen de Diagramas de Casos de uso</br>
+
+***
+
+![Diagramas](https://github.com/CQuiroga97/Chess2Chess/blob/master/imagenes/Diagrama%20Casos%20de%20Uso.png)
